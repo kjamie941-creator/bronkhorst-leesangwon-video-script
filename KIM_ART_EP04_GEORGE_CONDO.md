@@ -65,3 +65,10 @@
 - 길이 87.8초, 1080×1920, 30fps. 장면 시작(초): 0.0, 9.7, 21.5, 34.4, 49.0, 60.4, 72.6
 - 원작 이미지는 쓰지 않았다. 모든 장면은 코드로 직접 그린 설명용 그림이며, 작품은 실제 크기 비율과 정보 카드로만 소개했다. 장면 묘사는 위 표를 그림에 맞게 일부 단순화했다.
 - 내레이션은 AI 합성 음성(Supertonic, MIT 라이선스), 음악은 자체 제작. 유튜브 업로드 시 AI 음성 사용 여부 표시 기준을 확인한다.
+
+## V2 변경 (2026-12-18): 공개 라이선스 작품 반영
+- 4번째 장면의 Rush Hour 카드를 실제 작품 The Cracked Cardinal로 교체. Rush Hour는 공개 라이선스가 없어 영상에서 제외.
+- 바뀐 내레이션: "2004년 작품 〈금이 간 추기경〉. 옷차림은 옛 거장의 초상화처럼 단정하다. 그런데 얼굴은 조각조각 나뉘어 있다. 크게 뜬 초록 눈과 드러난 이가 한 얼굴에 함께 있다." / 5번째 장면 첫 문장은 "처음엔 낯설다."
+- 작품: George Condo, The Cracked Cardinal, 2004, 캔버스에 유채. 한글 제목은 우리가 옮긴 것.
+- 이용 조건: CC BY-SA 3.0. 갤러리와 작가 표기 조건으로 자유 이용 가능하다고 올린 이가 밝힘. 올린 이는 Skarstedt Gallery 사진가라고 적었으나, 위키미디어의 별도 권리자 확인(VRT) 표시는 없음.
+- 설명란 표기: George Condo, The Cracked Cardinal (2004). Photo: Skarstedt Gallery, via Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). 일부 확대함. https://commons.wikimedia.org/wiki/File:George_Condo,_The_Cracked_Cardinal.jpg
