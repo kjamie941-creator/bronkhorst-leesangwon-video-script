@@ -24,7 +24,7 @@
 - APRES SKI: https://www.arts-limited.com/products/werner-bronkhorst-apres-ski
 - Ski Resort: https://www.mu-um.com/?mid=02&act=dtl&idx=67984
 - Floating people: https://www.mu-um.com/?mid=02&act=dtl&idx=67986
-- BABY BLUE: 공식 WET 목록의 이미지와 작품 정보가 같은 섹션에 위치하는지 확인. 별도의 독립 작품 카탈로그 교차출처는 확보하지 못했으므로 공식 원문을 출처로 표시.
+- BABY BLUE: 공식 WET 목록의 이미지와 작품 정보가 같은 섹션에 위치하는지 확인. 공식 원문을 출처로 표시. 동일 제목의 2026년 Artsy 작품은 17.5 × 17.5 × 3cm 한정판 프린트(2025 원작과 다른 에디션)임을 확인하여 혼동 방지: https://www.artsy.net/artwork/werner-bronkhorst-baby-blue
 - 워너 경력·재료: https://wernerbronkhorst.com/pages/about ; https://hypebeast.com/2025/9/werner-bronkhorst-malbon-golf-artist-collection-ryder-cup-interview
 - 이상원 경력: https://www.woosongallery.com/ko/artists/36-lee-sang-won/
 - 공개 저작물 인용 원칙: https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029422789 ; https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000979132
