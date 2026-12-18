@@ -72,3 +72,14 @@
 - 추가 내레이션: "오래전부터 화가들은 숲속의 사슴을 그렸다."
 - 김우진 작가 작품은 자유 이용 가능한 이미지를 찾지 못해 정보 카드 유지.
 - 설명란 표기: Franz Marc, Rehe im Walde II (1914), Staatliche Kunsthalle Karlsruhe. Public domain, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Franz_Marc_020.jpg
+
+## V3 변경 (2026-12-18): 공개 명화로 교체 (최종본)
+장면 순서와 유튜브 설명란 표기. 모든 명화에 "김우진 작가의 작품 아님"을 표시했다.
+1. Ivan Shishkin, Winter (1890), State Russian Museum, Public domain. https://commons.wikimedia.org/wiki/File:Ivan_Shishkin_-_Winter.JPG
+2. Franz Marc, Dog Lying in the Snow (1911), Staedel Museum, Public domain. https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg
+   Edward Hicks, Noah's Ark (1846), Philadelphia Museum of Art, CC0. https://commons.wikimedia.org/wiki/File:Noah%27s_Ark_by_Edward_Hicks,_1846_(Philadelphia_museum_of_art).jpg
+3. Joseph Wright of Derby, An Iron Forge (1772), Tate, Public domain. https://commons.wikimedia.org/wiki/File:Joseph_Wright_-_An_Iron_Forge_-_Google_Art_Project.jpg
+4. 김우진 Deer (2026) 정보 카드: 자유 이용 가능한 이미지가 없어 크기와 색만 표시. 허락을 받으면 이 장면과 6번째 장면 후반을 실제 사진으로 교체한다.
+5. Wassily Kandinsky, Color Study: Squares with Concentric Circles (1913), Lenbachhaus, Public domain. https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Color_Study._Squares_with_Concentric_Circles.jpg
+6. Franz Marc, Deer in the Forest II (1914), Staatliche Kunsthalle Karlsruhe, Public domain. https://commons.wikimedia.org/wiki/File:Franz_Marc_020.jpg
+7. Ivan Shishkin, Pines Lit by the Sun (1886), Tretyakov Gallery, Public domain. https://commons.wikimedia.org/wiki/Special:Redirect/page/64118807

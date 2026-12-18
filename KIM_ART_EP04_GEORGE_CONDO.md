@@ -72,3 +72,17 @@
 - 작품: George Condo, The Cracked Cardinal, 2004, 캔버스에 유채. 한글 제목은 우리가 옮긴 것.
 - 이용 조건: CC BY-SA 3.0. 갤러리와 작가 표기 조건으로 자유 이용 가능하다고 올린 이가 밝힘. 올린 이는 Skarstedt Gallery 사진가라고 적었으나, 위키미디어의 별도 권리자 확인(VRT) 표시는 없음.
 - 설명란 표기: George Condo, The Cracked Cardinal (2004). Photo: Skarstedt Gallery, via Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). 일부 확대함. https://commons.wikimedia.org/wiki/File:George_Condo,_The_Cracked_Cardinal.jpg
+
+## V3 변경 (2026-12-18): 전 장면을 실제 작품으로 교체 (최종본)
+장면 순서와 유튜브 설명란 표기. 조지 콘도 외 작품은 화면에 "조지 콘도의 작품 아님"으로 표시했다.
+1. Honore Daumier, The Third-Class Carriage (c. 1862–64), The Met, CC0. https://commons.wikimedia.org/wiki/File:The_Third-Class_Carriage_MET_DT2142.jpg
+2. Wassily Kandinsky, Impression III (Konzert) (1911), Lenbachhaus, Public domain. https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_(Konzert)_-_GMS_78_-_Lenbachhaus.jpg
+3. Juan Gris, Violin and Glass (1913), Centre Pompidou, Public domain. https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Violine_und_Glas_-_1913.jpeg
+4. George Condo, The Cracked Cardinal (2004). Photo: Skarstedt Gallery, via Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:George_Condo,_The_Cracked_Cardinal.jpg
+   비교: El Greco, Cardinal Fernando Nino de Guevara (c. 1600), The Met, CC0. https://commons.wikimedia.org/wiki/File:Cardinal_Fernando_Ni%C3%B1o_de_Guevara_(1541%E2%80%931609)_MET_DT854.jpg
+5. George Condo, Red Antipodular Portrait. Photo: Soundandlight, via Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Red_Antipodular_Portrait.jpg
+6. George Condo, Black and Red Compression. Photo: Soundandlight, via Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Black_and_Red_Compression.jpg
+7. 1번 작품 재사용
+- 라이선스 링크: https://creativecommons.org/licenses/by-sa/3.0/ (일부 작품은 부분 확대함)
+- 바뀐 내레이션: 6번째 장면 첫 문장 "젊은 콘도는 재즈를 들으며 그림을 그렸다." (근거: 필립스 경매 해설 https://phillips.com/detail/george-condo/NY010422/121). Dancing to Miles는 공개 이미지가 없어 제외.
+- 주의: 콘도 이미지 3점은 같은 계정이 올렸고 권리자 확인(VRT) 표시를 확인하지 못했다. 공개 전 Skarstedt Gallery 확인 권장.
